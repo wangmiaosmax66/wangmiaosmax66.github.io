@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>银龄健康指南</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            font-size: 18px; line-height: 1.8;
+            color: #333; background-color: #f5f7fa;
+            max-width: 800px; margin: 0 auto; padding: 20px;
+        }
+        header {
+            text-align: center; padding: 40px 0 30px;
+            border-bottom: 3px solid #4CAF50; margin-bottom: 30px;
+        }
+        header h1 { font-size: 2.5rem; color: #2E7D32; margin-bottom: 10px; }
+        header p { color: #555; font-size: 1.1rem; }
+        .main-nav {
+            display: grid; grid-template-columns: repeat(2, 1fr);
+            gap: 15px; margin-bottom: 40px;
+        }
+        .nav-item {
+            background: white; padding: 30px 15px; text-align: center;
+            text-decoration: none; color: #333; border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            transition: all 0.25s ease;
+            display: flex; flex-direction: column; align-items: center; gap: 10px;
+        }
+        .nav-item:hover { transform: translateY(-4px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+        .nav-icon { font-size: 2.8rem; }
+        .nav-title { font-weight: 700; font-size: 1.2rem; color: #1B5E20; }
+        .nav-desc { font-size: 0.85rem; color: #888; line-height: 1.4; }
+        .nav-item:nth-child(1) { border-bottom: 4px solid #2196F3; }
+        .nav-item:nth-child(2) { border-bottom: 4px solid #FF9800; }
+        .nav-item:nth-child(3) { border-bottom: 4px solid #4CAF50; }
+        .nav-item:nth-child(4) { border-bottom: 4px solid #9C27B0; }
+        .section-title {
+            display: flex; align-items: center; gap: 10px;
+            margin-bottom: 20px; color: #333; font-size: 1.3rem;
+        }
+        .article-card {
+            background: white; padding: 25px; margin-bottom: 18px;
+            border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border-left: 4px solid #4CAF50;
+        }
+        .article-card h3 { color: #1B5E20; margin-bottom: 8px; font-size: 1.2rem; }
+        .article-card .meta { color: #999; font-size: 0.85rem; margin-bottom: 10px; }
+        .article-card p { color: #555; }
+        .read-more {
+            display: inline-block; margin-top: 8px; color: #4CAF50;
+            font-weight: 700; text-decoration: none; font-size: 0.95rem;
+        }
+        .read-more:hover { text-decoration: underline; }
+        footer {
+            text-align: center; margin-top: 50px; padding: 20px 0;
+            color: #999; font-size: 0.85rem; border-top: 1px solid #ddd;
+        }
+        footer .disclaimer { color: #e67e22; font-weight: 500; margin-top: 8px; }
+        @media (max-width: 500px) {
+            .main-nav { grid-template-columns: 1fr; }
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌿 银龄健康指南</h1>
+        <p>关爱长辈，守护健康每一天</p >
+    </header>
+    <nav class="main-nav">
+        <a href=" " class="nav-item">
+            <span class="nav-icon">👨‍⚕️</span>
+            <span class="nav-title">在线问诊</span>
+            <span class="nav-desc">一键连接医生，视频图文咨询</span>
+        </a >
+        <a href="#" class="nav-item">
+            <span class="nav-icon">💊</span>
+            <span class="nav-title">我的药箱</span>
+            <span class="nav-desc">用药提醒、药品说明与管理</span>
+        </a >
+        <a href="#" class="nav-item">
+            <span class="nav-icon">📋</span>
+            <span class="nav-title">健康档案</span>
+            <span class="nav-desc">体检报告、病历统一保管</span>
+        </a >
+        <a href="#" class="nav-item">
+            <span class="nav-icon">❤️</span>
+            <span class="nav-title">健康服务</span>
+            <span class="nav-desc">预约体检、健康课程与资讯</span>
+        </a >
+    </nav>
+    <main>
+        <div class="section-title"><span>📝</span> 健康科普</div>
+        <article class="article-card">
+            <h3>老年人如何吃得营养又健康？记住“10个拳头”原则</h3>
+            <p class="meta">📅 2026-05-10 | 🏷️ 饮食营养</p >
+            <p>上了年纪，消化吸收能力下降，但营养需求并未减少。掌握“10个拳头”原则，轻松安排每日膳食搭配...</p >
+            <a href="#" class="read-more">阅读全文 →</a >
+        </article>
+        <article class="article-card">
+            <h3>适合65岁以上老人的居家防跌倒指南</h3>
+            <p class="meta">📅 2026-05-08 | 🏷️ 安全防护</p >
+            <p>跌倒是老年人常见的意外诱因。简单的居家改造和每日平衡训练，能大大降低风险。从这5步检查开始...</p >
+            <a href="#" class="read-more">阅读全文 →</a >
+        </article>
+        <article class="article-card">
+            <h3>高血压老人夏季运动的“三五七”原则</h3>
+            <p class="meta">📅 2026-05-05 | 🏷️ 慢病管理</p >
+            <p>夏季血压容易波动，运动时间、强度和补水方式都有讲究。医生建议的“三五七”原则是什么？</p >
+            <a href="#" class="read-more">阅读全文 →</a >
+        </article>
+    </main>
+    <footer>
+        <p>© 2026 银龄健康指南</p >
+        <p class="disclaimer">⚠️ 本网站内容仅供科普参考，不能替代医生诊断。如有不适请及时就医。</p >
+    </footer>
+</body>
+</html>
